@@ -41,7 +41,6 @@ cp TEMPLATE.md terms/01-foundations/machine-learning.md
 git add . && git commit -m "Add: machine learning" && git push
 ```
 Sunday: `cp reviews/TEMPLATE-review.md reviews/week-01.md`, fill it from memory, then commit with `Review: week 01`.
-
 ## Commit message style
 - `Add: <thing>` for something new
 - `Update: <thing>` for a change

@@ -1,9 +1,9 @@
 # Roadmap: 120 terms in 20 weeks
 
-One term a day, six days a week. Sunday is review day: write `reviews/week-NN.md`.
+One term a day, Monday to Saturday. Sunday is review day: write `reviews/week-NN.md`.
 The order follows the AI lifecycle: learn, build, maintain, monitor, secure. It also runs alongside your AWS MLA course.
 
-## Week 01: Foundations (week of Dec 10)
+## Week 01: Foundations (week of Dec 14)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -15,7 +15,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Train, validation and test sets → `terms/01-foundations/train-validation-and-test-sets.md`
 - [ ] Sunday review → `reviews/week-01.md`
 
-## Week 02: Types of learning (week of Dec 17)
+## Week 02: Types of learning (week of Dec 21)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -27,7 +27,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Clustering → `terms/02-types-of-learning/clustering.md`
 - [ ] Sunday review → `reviews/week-02.md`
 
-## Week 03: Data (week of Dec 24)
+## Week 03: Data (week of Dec 28)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -39,7 +39,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Imputation (missing values) → `terms/03-data/imputation-missing-values.md`
 - [ ] Sunday review → `reviews/week-03.md`
 
-## Week 04: Data quality and storage (week of Dec 31)
+## Week 04: Data quality and storage (week of Jan 04)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -51,7 +51,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] Data lake vs data warehouse → `terms/04-data-quality-and-storage/data-lake-vs-data-warehouse.md`
 - [ ] Sunday review → `reviews/week-04.md`
 
-## Week 05: Training (week of Jan 07)
+## Week 05: Training (week of Jan 11)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -63,7 +63,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Underfitting → `terms/05-training/underfitting.md`
 - [ ] Sunday review → `reviews/week-05.md`
 
-## Week 06: Better training (week of Jan 14)
+## Week 06: Better training (week of Jan 18)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -75,7 +75,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Early stopping → `terms/06-better-training/early-stopping.md`
 - [ ] Sunday review → `reviews/week-06.md`
 
-## Week 07: Classic models (week of Jan 21)
+## Week 07: Classic models (week of Jan 25)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -87,7 +87,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] K-means → `terms/07-classic-models/k-means.md`
 - [ ] Sunday review → `reviews/week-07.md`
 
-## Week 08: Neural networks (week of Jan 28)
+## Week 08: Neural networks (week of Feb 01)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -99,7 +99,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] Transfer learning → `terms/08-neural-networks/transfer-learning.md`
 - [ ] Sunday review → `reviews/week-08.md`
 
-## Week 09: Evaluation (week of Feb 04)
+## Week 09: Evaluation (week of Feb 08)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -111,7 +111,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] ROC curve and AUC → `terms/09-evaluation/roc-curve-and-auc.md`
 - [ ] Sunday review → `reviews/week-09.md`
 
-## Week 10: Evaluation in practice (week of Feb 11)
+## Week 10: Evaluation in practice (week of Feb 15)
 
 Where to read: [Google ML Glossary](https://developers.google.com/machine-learning/glossary) + [ML Crash Course](https://developers.google.com/machine-learning/crash-course)
 
@@ -123,7 +123,7 @@ Where to read: [Google ML Glossary](https://developers.google.com/machine-learni
 - [ ] LLM evals → `terms/10-evaluation-in-practice/llm-evals.md`
 - [ ] Sunday review → `reviews/week-10.md`
 
-## Week 11: How LLMs work (week of Feb 18)
+## Week 11: How LLMs work (week of Feb 22)
 
 Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) + Google ML Glossary
 
@@ -135,7 +135,7 @@ Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course
 - [ ] Context window → `terms/11-how-llms-work/context-window.md`
 - [ ] Sunday review → `reviews/week-11.md`
 
-## Week 12: Shaping LLMs (week of Feb 25)
+## Week 12: Shaping LLMs (week of Mar 01)
 
 Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) + Google ML Glossary
 
@@ -147,7 +147,7 @@ Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course
 - [ ] Prompt engineering → `terms/12-shaping-llms/prompt-engineering.md`
 - [ ] Sunday review → `reviews/week-12.md`
 
-## Week 13: Generative AI apps (week of Mar 04)
+## Week 13: Generative AI apps (week of Mar 08)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -159,7 +159,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] Semantic search → `terms/13-generative-ai-apps/semantic-search.md`
 - [ ] Sunday review → `reviews/week-13.md`
 
-## Week 14: AI agents (week of Mar 11)
+## Week 14: AI agents (week of Mar 15)
 
 Where to read: [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) + [MCP docs](https://modelcontextprotocol.io)
 
@@ -171,7 +171,7 @@ Where to read: [Anthropic: Building effective agents](https://www.anthropic.com/
 - [ ] Agent memory → `terms/14-ai-agents/agent-memory.md`
 - [ ] Sunday review → `reviews/week-14.md`
 
-## Week 15: Small and fast models (week of Mar 18)
+## Week 15: Small and fast models (week of Mar 22)
 
 Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course) + Google ML Glossary
 
@@ -183,7 +183,7 @@ Where to read: [Hugging Face LLM Course](https://huggingface.co/learn/llm-course
 - [ ] GPU and CUDA → `terms/15-small-and-fast-models/gpu-and-cuda.md`
 - [ ] Sunday review → `reviews/week-15.md`
 
-## Week 16: Build and deploy (week of Mar 25)
+## Week 16: Build and deploy (week of Mar 29)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -195,7 +195,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] CI/CD for ML → `terms/16-build-and-deploy/ci-cd-for-ml.md`
 - [ ] Sunday review → `reviews/week-16.md`
 
-## Week 17: Maintain (week of Apr 01)
+## Week 17: Maintain (week of Apr 05)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -207,7 +207,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] Canary and shadow deployment → `terms/17-maintain/canary-and-shadow-deployment.md`
 - [ ] Sunday review → `reviews/week-17.md`
 
-## Week 18: Monitor (week of Apr 08)
+## Week 18: Monitor (week of Apr 12)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -219,7 +219,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] Feedback loop → `terms/18-monitor/feedback-loop.md`
 - [ ] Sunday review → `reviews/week-18.md`
 
-## Week 19: Secure (week of Apr 15)
+## Week 19: Secure (week of Apr 19)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
@@ -231,7 +231,7 @@ Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search th
 - [ ] Guardrails → `terms/19-secure/guardrails.md`
 - [ ] Sunday review → `reviews/week-19.md`
 
-## Week 20: Responsible AI (week of Apr 22)
+## Week 20: Responsible AI (week of Apr 26)
 
 Where to read: [AWS "What is" pages](https://aws.amazon.com/what-is/) (search the term) + Google ML Glossary
 
